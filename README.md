@@ -14,8 +14,8 @@ Changing the city or the unit in the settings loads the forecast again. `MainAct
 
 ## Stack
 
-- Java with AndroidX AppCompat 1.8.0, Material Components 1.14.0, ConstraintLayout 2.2.2, AndroidX Preference 1.2.1 and Navigation 2.10.0.
-- Android Gradle Plugin 9.4.0 and Gradle 9.7.1 through the Gradle wrapper.
+- Java with AndroidX AppCompat 1.8.0, Material Components 1.14.0, ConstraintLayout 2.2.2, AndroidX Preference 1.2.1 and Navigation 2.10.2.
+- Android Gradle Plugin 9.5.3 and Gradle 9.7.1 through the Gradle wrapper.
 - `minSdkVersion` 24, `targetSdkVersion` 30 and `compileSdk` 36, from `BSAWeatherApp/app/build.gradle`.
 
 ## API key
