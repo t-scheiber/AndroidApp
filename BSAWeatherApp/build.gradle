@@ -5,7 +5,25 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath "com.android.tools.build:gradle:9.4.0"
+        classpath "com.android.tools.build:gradle:9.5.3"
+
+        // Android Gradle Plugin 9.5.3 depends on older versions of the build
+        // libraries below, and those versions have published security
+        // advisories. Each line asks Gradle for a patched version. Remove a
+        // line once the plugin itself depends on that version or a newer one.
+        //
+        // The Kotlin plugin version also sets the kotlin-stdlib version that is
+        // packaged into the app. Android Gradle Plugin 9.6 uses 2.5.0 by default.
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0"
+        constraints {
+            classpath "com.google.guava:guava:33.8.0-jre"
+            classpath "org.apache.commons:commons-lang3:3.22.0"
+            classpath "org.bitbucket.b_c:jose4j:0.9.7"
+            classpath "org.bouncycastle:bcpkix-jdk18on:1.87"
+            classpath "org.bouncycastle:bcprov-jdk18on:1.87"
+            classpath "org.bouncycastle:bcutil-jdk18on:1.87"
+            classpath "org.jdom:jdom2:2.0.6.1"
+        }
 
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
