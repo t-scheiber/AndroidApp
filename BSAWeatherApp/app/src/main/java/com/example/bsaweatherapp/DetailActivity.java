@@ -15,6 +15,7 @@ public class DetailActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.detail_weather);
+        findViewById(android.R.id.content).setFitsSystemWindows(true);
         WeatherData wd = (WeatherData) getIntent().getSerializableExtra(VALUE_KEY);
 
 
